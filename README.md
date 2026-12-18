@@ -45,6 +45,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [Aloudwell for Google Docs](https://addons.greatwork.company/docs-read-aloud?ref=awelist-awesome-web-accessibility) - Hear Google Docs read aloud while each word lights up. Start at the cursor, read a selection, or resume where you stopped.
 
 ## Designing for Accessibility
 
